@@ -18,16 +18,6 @@ The project uses three Business Intelligence and Data Analytics tools — **Micr
 | Power BI | Interactive Business Intelligence Dashboard |
 | Tableau | Data Visualization & Interactive Reports |
 
-## 📊 Dashboard Previews
-
-### 1. Excel Dashboard
-![Excel Dashboard](Dashboard_Images/Excel_Dashboard.png)
-
-### 2. Power BI Dashboard
-![Power BI Dashboard](Dashboard_Images/PowerBI_Dashboard.png)
-
-### 3. Tableau Dashboard
-![Tableau Dashboard](Dashboard_Images/Tableau_Dashboard.png)
 
 ## 🔍 Key Analysis
 
@@ -46,9 +36,9 @@ The project uses three Business Intelligence and Data Analytics tools — **Micr
 Zomato-Data-Analysis-Dashboard/
 │
 ├── Dashboard_Images/
-│   ├── Excel_Dashboard.png
-│   ├── PowerBI_Dashboard.png
-│   └── Tableau_Dashboard.png
+│   ├── Excel_Dashboard.jpeg
+│   ├── PowerBI_Dashboard.jpeg
+│   └── Tableau_Dashboard.jpeg
 │
 ├── Excel/
 │   └── Zomata - Dashboard2.xlsx
